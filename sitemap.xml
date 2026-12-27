@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Add a <url> block for each new finished case study. Leave out the blank template. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://dejacherese.com/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://dejacherese.com/projects/rebellion-stryker.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://dejacherese.com/projects/dineflow-ai.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+</urlset>

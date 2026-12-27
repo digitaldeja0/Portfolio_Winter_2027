@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>DineFlow AI | Deja Cherese</title>
+<meta name="description" content="How Deja Cherese co-led a team that built DineFlow AI, a restaurant management platform, in a 6-week software engineering cohort.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://dejacherese.com/projects/dineflow-ai.html">
+<link rel="icon" href="../media/favicon.ico" sizes="any">
+<meta name="author" content="Deja Cherese">
+<meta name="theme-color" content="#10374e">
+<!-- Link preview for LinkedIn, Slack, Facebook, iMessage and X. Images must be full addresses, 1200 x 630. -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Deja Cherese">
+<meta property="og:title" content="DineFlow AI | Deja Cherese">
+<meta property="og:description" content="How Deja Cherese co-led a team that built DineFlow AI, a restaurant management platform, in a 6-week software engineering cohort.">
+<meta property="og:url" content="https://dejacherese.com/projects/dineflow-ai.html">
+<meta property="og:image" content="https://dejacherese.com/media/projects/dineflow-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DineFlow logo beside a hand holding a tablet that shows the restaurant app">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono&display=swap">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true">
+  <!-- Footage: TRAPHITHO on Pixabay, https://pixabay.com/videos/mountain-landscape-cloud-mist-19030/ -->
+  <video muted loop playsinline preload="auto">
+    <source src="../media/background-phone.mp4" type="video/mp4" media="(max-width:700px) and (orientation:portrait)">
+    <source src="../media/background.mp4" type="video/mp4">
+  </video>
+</div>
+
+<!-- This page's own nav. Edit it here without affecting any other page. -->
+<nav class="nav" aria-label="Main">
+  <ul>
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../index.html#projects" aria-current="true">Projects</a></li>
+  </ul>
+</nav>
+
+<main class="case">
+  <header class="glass hero">
+    <h1>DineFlow AI</h1>
+    <p class="role">I co-led the team that built an AI-powered restaurant management platform in six weeks.</p>
+    <div class="actions">
+      <a class="btn solid" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=vI9dj4b5SRI">Watch Demo</a>
+    </div>
+  </header>
+
+  <figure class="glass wide">
+    <div class="frame"><img src="../media/projects/dineflow-banner.webp" alt="DineFlow logo beside a hand holding a tablet that shows the app" width="1280" height="720"></div>
+    <figcaption>DineFlow AI brings orders, inventory and prep planning into one place.</figcaption>
+  </figure>
+
+  <section class="glass">
+    <h2>The Problem</h2>
+    <div class="body prose">
+      <p>Restaurants juggle orders, stock, prep, staff and suppliers, often in separate systems. That makes it hard to know what to prep, what to reorder and what is going to waste.</p>
+      <p>In February 2025 I joined the Dallas Software Developers Group&#39;s software engineering cohort as a Team Co-Lead. We had six weeks to design and build one platform that connects it all.</p>
+    </div>
+  </section>
+
+  <section class="glass">
+    <h2>My Role</h2>
+    <div class="body prose">
+      <h3>Leading the team</h3>
+      <p>I co-led with Mike, guiding technical strategy, UX and how the team worked together. We met several times a week to adjust scope and respond to what we learned. The hardest part was managing scope creep, so we kept weighing each idea against the deadline.</p>
+      <h3>Planning</h3>
+      <p>We started with a FigJam session where everyone added features, architecture ideas and user pain points. I then mapped how servers, kitchen staff and managers would each move through the system, so we were building for real people and not just a feature list.</p>
+      <h3>UX direction</h3>
+      <p>I sketched the early user journeys to get the team on the same page. Our lead designer turned them into high-fidelity Figma mockups, and we spent the final week refining the interface and how it worked across devices.</p>
+    </div>
+  </section>
+
+  <figure class="glass wide">
+    <div class="frame"><img src="../media/projects/dineflow-figjam.webp" alt="FigJam brainstorming board with grouped sticky notes and user flow diagrams" width="1669" height="728" loading="lazy"></div>
+    <figcaption>Our FigJam board, with ideas grouped into frontend, backend and predictive features.</figcaption>
+  </figure>
+
+  <figure class="glass wide">
+    <div class="frame"><img src="../media/projects/dineflow-figma.webp" alt="Figma screens for the home, settings, menu, order tracking, inventory and productivity pages" width="1154" height="814" loading="lazy"></div>
+    <figcaption>Figma screens for each part of the app.</figcaption>
+  </figure>
+
+  <section class="glass">
+    <h2>What We Built</h2>
+    <div class="body prose">
+      <h3>Orders and inventory</h3>
+      <p>Tickets are tracked from the point of sale to the kitchen. Completed orders deduct their ingredients automatically, and low stock triggers a reorder through a supplier API.</p>
+      <h3>Forecasting</h3>
+      <p>Machine learning models use past orders and traffic patterns to suggest what to prep and when.</p>
+      <h3>Profit and waste</h3>
+      <p>A dashboard shows what each dish earns, what its ingredients cost and how much is wasted.</p>
+      <h3>Dina, the AI assistant</h3>
+      <p>A built-in chatbot answers staff questions and helps them find their way around.</p>
+      <h3>Tech stack</h3>
+      <p>Next.js, TypeScript and Tailwind on the frontend. Node.js, Express and PostgreSQL with Prisma on the backend. Python for forecasting, Figma for design, and Jira and GitHub to run the project.</p>
+    </div>
+  </section>
+
+  <figure class="glass wide">
+    <div class="frame"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=vI9dj4b5SRI" tabindex="-1" aria-hidden="true"><img src="../media/projects/dineflow-demo.jpg" alt="" width="1280" height="720" loading="lazy"></a></div>
+    <figcaption><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=vI9dj4b5SRI">Watch the DineFlow demo on YouTube</a></figcaption>
+  </figure>
+
+  <section class="glass">
+    <h2>The Result</h2>
+    <div class="body prose">
+      <p>We finished a working prototype in six weeks and presented it at the cohort&#39;s live showcase. Peers and mentors saw real commercial potential in it, and praised the forecasting and how smoothly the frontend and backend worked together.</p>
+      <p>I learned that a team moves faster when the goal is clear and people have room to try work outside their comfort zone. That is how I like to lead.</p>
+      <p>You can <a target="_blank" rel="noopener" href="https://github.com/allaboutmike/smart-kitchen-mgmt">view the code on GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section class="glass">
+    <h2>The Team</h2>
+    <div class="body prose">
+      <p>DineFlow was a group effort. Thank you to Mike (co-lead and technical strategy), Belle (AI, full-stack and visual design), Gilbert (UX/UI and frontend), Sean (full-stack and design systems), Brandon (frontend, UI and QA), Jacob (backend and architecture) and Keelen (backend, documentation and user testing).</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <p>Copyright Deja 2020-2026 ©</p>
+    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/dejacherese/">LinkedIn</a>
+    <a target="_blank" rel="noopener" href="https://github.com/digitaldeja0">GitHub</a>
+    <button type="button" id="motion">Pause motion</button>
+  </div>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Netlify redirects: old address, new address, type.
+# 301 = moved for good. 302 = for now, so these can point to a new page later.
+
+/projects/web/           /projects/rebellion-stryker.html  301
+/projects/dineflow/      /projects/dineflow-ai.html        301
+
+/projects/ux/            /  302
+/projects/app-catcher/   /  302
+/projects/ez-game-art/   /  302
+/projects/               /  302
+/categories/             /  302
+/tags/                   /  302

@@ -1,0 +1,139 @@
+:root{
+  color-scheme:light;
+  --navy:#10374e; --navy-glass:rgb(16 55 78 / .86);
+  --ink:#17242c;
+  --mono:"Roboto Mono",ui-monospace,Menlo,monospace;
+  --nav-h:64px; --r:12px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 24px);background:#1b2a35}
+body{margin:0;color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--navy)}
+
+/* Background video: fixed, so the page scrolls over it */
+.backdrop{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#1b2a35 url(media/poster.jpg) center/cover}
+.backdrop video{width:100%;height:100%;object-fit:cover;display:block}
+.backdrop::after{content:"";position:absolute;inset:0;background:rgb(14 30 38 / .14)}
+@media(max-width:700px) and (orientation:portrait){.backdrop{background-image:url(media/poster-phone.jpg)}}
+
+/* Sticky nav */
+.nav{position:sticky;top:0;z-index:10;background:var(--navy-glass);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgb(255 255 255 / .14)}
+.nav ul{list-style:none;padding:0 16px;height:var(--nav-h);display:flex;justify-content:center;align-items:center;gap:clamp(2px,2vw,16px)}
+.nav a{display:flex;align-items:center;height:44px;padding:0 10px;color:#fff;font-weight:600;font-size:16px;text-decoration:underline 2px transparent;text-underline-offset:7px;transition:text-decoration-color .2s}
+.nav a:hover,.nav a[aria-current]{text-decoration-color:#fff}
+
+main{width:min(920px,100% - 32px);margin:0 auto;padding:clamp(56px,13vh,132px) 0 clamp(64px,10vh,112px);display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(40px,8vh,80px)}
+
+/* Glass: one recipe for every section */
+.glass{color:#fff;border-radius:20px;border:1px solid rgb(255 255 255 / .28);overflow:clip;
+  background:linear-gradient(160deg,rgb(38 58 70 / .5),rgb(16 30 38 / .54));
+  -webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);
+  box-shadow:inset 0 1px 0 rgb(255 255 255 / .3),0 18px 50px rgb(4 12 18 / .3)}
+.glass>h2{background:rgb(16 55 78 / .5);border-bottom:1px solid rgb(255 255 255 / .16);font-size:26px;line-height:1.2;font-weight:700;letter-spacing:-.01em;padding:18px clamp(18px,3vw,28px)}
+.body{padding:clamp(22px,3.4vw,36px) clamp(18px,3vw,28px)}
+
+.hero{padding:clamp(28px,5vw,48px) clamp(20px,4vw,44px)}
+.hero h1{font-weight:300;font-size:clamp(44px,8.4vw,80px);line-height:1.05;letter-spacing:-.035em}
+.hero .role{font-weight:700;font-size:clamp(19px,2.7vw,25px);line-height:1.35;margin-top:18px}
+.hero .proof{font-weight:600;font-size:clamp(15px,2vw,17px);margin-top:8px}
+.hero .aside{font-family:var(--mono);font-size:clamp(14px,1.9vw,17px);margin-top:14px}
+.hero:has(.headshot){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px clamp(24px,4vw,44px)}
+.headshot{order:1;width:clamp(150px,22vw,210px);aspect-ratio:1;border-radius:50%;overflow:clip;display:grid;place-items:center;background:rgb(255 255 255 / .14);border:2px solid rgb(255 255 255 / .6);font-weight:600;font-size:15px}
+.headshot img{display:block;width:100%;height:100%;object-fit:cover}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .email{font-weight:600;margin-top:16px}
+.hero .email a{display:inline-block;padding:8px 0;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:24px;border:2px solid var(--navy);font-weight:700;font-size:16px;text-decoration:none;transition:background .2s,color .2s}
+.btn.solid{background:var(--navy);color:#fff}.btn.plain{background:#fff;color:#12202a}
+.btn.solid:hover{background:#fff;color:var(--navy)}.btn.plain:hover{background:var(--navy);color:#fff}
+
+.about .field{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 24px;align-items:baseline}
+.about .label{font-size:17px;line-height:27px;font-weight:600;letter-spacing:0}
+.about h3{text-wrap:balance;font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:600;letter-spacing:-.01em}
+.about .message{margin-top:20px;border-top:1px solid rgb(255 255 255 / .22);padding-top:20px}
+.about .message div p{max-width:68ch}
+.about .message p+p{margin-top:12px}
+.about mark{background:#f3d9b8;color:var(--ink);padding:0 .28em;border-radius:6px}
+.about .rest{margin-top:12px}
+.about .rest[hidden],.read-more[hidden]{display:none}
+.read-more{min-height:44px;margin-top:8px;padding:0;border:0;background:none;color:#fff;font:600 17px/1 Inter,system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+
+/* Experience */
+.jobs{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.jobs li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px}
+.jobs li+li{border-top:1px solid rgb(255 255 255 / .22);padding-top:24px}
+.jobs h3{font-size:21px;line-height:1.3;font-weight:700}
+.jobs .years{font-weight:600;line-height:27px}
+.jobs .title{font-weight:600;margin:2px 0 8px}
+.jobs blockquote{margin:16px 0 0;padding-left:16px;border-left:3px solid #f3d9b8}
+.jobs blockquote p{font-weight:600}
+.jobs blockquote footer{font-size:15px}
+
+/* Certifications and speaking */
+.creds h3{font-size:21px;line-height:1.3;font-weight:700}
+.creds ul{list-style:none;padding:0;margin-top:14px;display:grid;gap:16px}
+.creds ul+h3{margin-top:26px;border-top:1px solid rgb(255 255 255 / .22);padding-top:24px}
+.creds li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:2px 24px}
+.creds h4{margin:0;font-size:17px;line-height:27px;font-weight:600}
+.creds .years{font-weight:600;line-height:27px}
+
+.stack{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:26px 8px}
+.stack li{display:grid;justify-items:center;align-content:start;gap:12px;text-align:center;font-size:15px;font-weight:500;line-height:1.25}
+.tile{font-style:normal;display:grid;place-items:center;width:76px;height:76px;border-radius:18px;background:rgb(255 255 255 / .92);border:1px solid #fff;box-shadow:0 6px 16px rgb(4 12 18 / .22)}
+.stack svg{width:44px;height:44px}
+.stack span{padding:3px 10px;border-radius:12px;transition:background .2s,color .2s}
+.stack li:hover span{background:#b3cddd;color:var(--ink)}
+/* Tech stack ticker: script.js adds .moving and a second copy of the list, so the loop has no gap.
+   Without JavaScript, or with reduced motion on, the icons stay in a still grid. */
+.ticker.moving{display:flex;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.ticker.moving .stack{display:flex;flex:none;gap:0;padding-left:0;padding-right:0;animation:ticker 48s linear infinite}
+.ticker.moving li{width:118px}
+.ticker.waiting .stack,.ticker.moving:hover .stack,.ticker.paused .stack{animation-play-state:paused}
+@keyframes ticker{to{transform:translateX(-100%)}}
+
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3.6vw,36px)}
+.card{background:rgb(8 20 28 / .42);border:1px solid rgb(255 255 255 / .22);border-radius:var(--r);overflow:clip;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.info{flex:1;padding:18px 18px 6px;font-size:16px;line-height:1.5}
+.card h3{font-size:19px;line-height:1.3;font-weight:700;margin:12px 0 6px}
+.tag{width:fit-content;padding:4px 12px;border-radius:12px;font-size:13px;font-weight:600;line-height:1.4;color:var(--ink)}
+.tag.web{background:#b3cddd}.tag.email{background:#f3d9b8}.tag.other{background:#d9cdee}
+.shot{aspect-ratio:16/10;background:rgb(255 255 255 / .12);display:grid;place-items:center;text-align:center;padding:20px;font-size:15px;line-height:1.4}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot:has(img){padding:0}
+.links{display:flex;flex-wrap:wrap;gap:0 16px;justify-content:space-between;padding:8px 18px}
+.links a{display:flex;align-items:center;min-height:44px;font-weight:600;font-size:16px;text-underline-offset:4px}
+.links a:hover{text-decoration-thickness:2px}
+.more{margin-top:28px;font-weight:600}
+.more a{text-underline-offset:4px}
+.history{border-top:1px solid rgb(255 255 255 / .22);padding-top:24px;margin-top:24px}
+
+/* Project filter */
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.filter[hidden]{display:none}
+.filter button{min-height:44px;padding:0 20px;border-radius:22px;border:1px solid rgb(255 255 255 / .6);background:rgb(8 20 28 / .42);color:#fff;font:600 16px/1 Inter,system-ui,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.filter button:hover{background:rgb(255 255 255 / .2)}
+.filter button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+
+/* Case study pages (projects folder) */
+.case .hero h1{font-size:clamp(38px,6.6vw,62px);overflow-wrap:break-word}
+.wide{margin:0}
+.frame{min-height:200px;display:grid;place-items:center;text-align:center;font-weight:600}
+.frame:not(:has(img)){aspect-ratio:16/10;padding:20px}
+.frame img{display:block;width:100%;height:auto}
+.wide figcaption{padding:14px clamp(18px,3vw,28px);font-size:15px;border-top:1px solid rgb(255 255 255 / .16)}
+.prose p{max-width:68ch}
+.prose p+p,.prose h3+p{margin-top:12px}
+.prose h3{font-size:21px;line-height:1.3;font-weight:700}
+.prose p+h3{margin-top:28px}
+
+body>footer{background:var(--navy-glass);color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-weight:600;font-size:15px}
+footer div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:12px clamp(16px,2.4vw,32px)}
+footer p{margin-right:auto}
+footer a,footer button{display:inline-flex;align-items:center;min-height:44px;font:inherit;color:#fff;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+
+@media(max-width:620px){.about .field,.projects,.jobs li,.creds li,.hero:has(.headshot){grid-template-columns:minmax(0,1fr)}.headshot{order:0}}
+@media(prefers-reduced-transparency:reduce){.glass{background:#253238}.nav,.glass>h2,body>footer{background:var(--navy)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

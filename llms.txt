@@ -1,0 +1,24 @@
+# Deja Cherese
+
+> Senior Email Marketing Specialist and Web Developer. Salesforce Certified, and a speaker at Unspam 2026.
+
+Deja designs, codes, and tests emails and websites. Current role: Senior Email Marketing Specialist at HD Supply. Previously: Email and SMS Specialist at AMB Sports and Entertainment, and freelance design, development, and copywriting as Hey Deja.
+
+Main tools: Salesforce Marketing Cloud, Movable Ink, HTML, CSS, JavaScript, React, Figma, Shopify, and WordPress.
+
+## Portfolio
+
+- [Homepage](https://dejacherese.com/): experience, certifications, speaking, tech stack, and projects
+- [Rebellion Stryker case study](https://dejacherese.com/projects/rebellion-stryker.html): official website for a multiplayer game, built with Next.js and Tailwind CSS
+- [DineFlow AI case study](https://dejacherese.com/projects/dineflow-ai.html): restaurant management prototype built by a team Deja co-led in six weeks
+
+## Email projects
+
+- [Fennel and Dew](https://digitaldeja0.github.io/FennelAndDewEmail/): abandoned cart email for a skincare brand
+- [Birthday email template](https://digitaldeja0.github.io/Birthday-Email-Template/): birthday offer with dark mode styles and Outlook fallbacks
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/dejacherese/)
+- [GitHub](https://github.com/digitaldeja0)
+- [Behance](https://www.behance.net/dejacherese)
